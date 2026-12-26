@@ -3,9 +3,10 @@
   <img alt="Isabela Carone. Engenharia de IA e Visão Computacional." src="assets/banner-claro.svg" width="100%">
 </picture>
 
-Oi, eu sou a Isabela. Construo redes neurais e as aplicações que usam elas, tanto no trabalho quanto nos meus próprios projetos.
+Oi! Sou a Isabela :p 
+<p> Construo redes neurais e as aplicações que usam elas, tanto no trabalho quanto nos meus próprios projetos.
 
-Sou cientista de dados na [Elo e-Health](https://github.com/elo-e-health), uma startup de saúde, onde trabalho com redes neurais, painéis de indicadores e aplicações web, do código ao deploy na nuvem. Também estou terminando Sistemas de Informação na UVV, em Vila Velha.
+Sou Cientista de Dados Júnior e Pesquisadora na [Elo e-Health](https://github.com/elo-e-health), uma startup de saúde, onde trabalho com redes neurais, painéis de indicadores e aplicações web, do código ao deploy na nuvem. Também estou terminando Sistemas de Informação na UVV, em Vila Velha.
 
 Fora da Elo, desenvolvo agentes e automações na [Why Not Systems](https://github.com/Why-Not-Systems). Um dos fluxos que construí produz vídeos para redes sociais do roteiro à publicação, e a minha parte é aprovar.
 
@@ -27,7 +28,7 @@ Construí um fluxo que faz vídeos do roteiro à publicação, com um agente por
 
 Se a verificação reprova, o vídeo volta para a etapa que errou. Nada vai ao ar sem o meu ok. Hoje uso a criação e a verificação, e publico pelo YouTube Studio.
 
-## Projetos meus
+## Meus projetos
 
 - **Segmentação de AVC hemorrágico em tomografia:** comparo U-Net e nnU-Net 2D e testo se encontrar a lesão com YOLO, antes de segmentar, melhora o resultado.
 - **Central pessoal:** um painel que fiz para juntar meus projetos, minha agenda e meu servidor. Usa React, TypeScript, FastAPI e SQLite.
